@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+
+target/
+node_modules/
+dist/
+.angular/
+.DS_Store
+.idea/
+.vscode/
+*.log
